@@ -80,6 +80,7 @@
 - [Monitive](http://monitive.com/)
 - [RapidSpike](http://www.rapidspike.com/) ![Beta](http://f.cl.ly/items/2t1Q293U0B3J3a2p2L3A/betabadge.png)
 - [Monitority](http://monitority.com/) ![Beta](http://f.cl.ly/items/2t1Q293U0B3J3a2p2L3A/betabadge.png)
+- [IsDownNow](https://isdownnow.com/)
 
 ## 💯 Status Pages
 
