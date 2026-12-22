@@ -89,6 +89,7 @@
 ## 🌱 Leads Pages
 
 - [Landingi](http://landingi.com/pricing)
+- [CRM for Agents](https://crmforagents.ai) - AI-assisted CRM and lead follow-up platform built for sales and real estate agents.
 - [InstaPage](https://instapage.com)
 - [WishPond](https://www.wishpond.com/pricing/)
 
