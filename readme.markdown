@@ -178,6 +178,7 @@
 ## :page_facing_up: Invoice
 - [Manta](https://manta.life/)
 - [Billdogg](https://billdogg.com/)
+- [QuickInvoice](https://htmlpreview.github.io/?https://raw.githubusercontent.com/mindtrickzz/autonoom-1/main/docs/index.html) - Free offline single-file HTML/PDF invoice & quote generator (no signup, no watermark)
 
 ## License
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
