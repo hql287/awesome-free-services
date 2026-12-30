@@ -103,6 +103,7 @@
 
 ## 📬 Email Hosting
 
+- [Free Custom Domain Email](https://freecustomdomain.email/) — hosted mail on an existing domain. The free public beta offers up to 10 mailboxes and 500 MB shared storage, subject to signup availability.
 - [Zoho Mail](https://www.zoho.com/mail/zohomail-pricing.html)
 
 ## 📢 Transactional Email & Email Marketing
