@@ -27,6 +27,7 @@
 - [Web Hosting](#-web-hosting)
 - [Invoice](#invoice)
 - [License](#license)
+- [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub/Linear/Jira sync.
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
