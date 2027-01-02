@@ -147,6 +147,7 @@
 - [Intercome](https://www.intercom.io/)
 - [NewRelic](http://newrelic.com/)
 - [MixPanel](https://mixpanel.com/pricing/)
+- [Verpeak](https://verpeak.com/tools/ai-bots-checker) - AI search visibility & 42-bot AI crawler checker (Free plan available)
 
 ## 💼 CRM
 
